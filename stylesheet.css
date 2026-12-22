@@ -193,3 +193,8 @@ span.highlight {
 .honors-list li:last-child { border-bottom: 0; }
 .honor-year { color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .honor-org { color: var(--text-muted); }
+
+/* ── News ── */
+.older-news { margin-top: 6px; }
+.older-news summary { cursor: pointer; color: var(--text-muted); padding: 6px 0; }
+.older-news summary:hover { color: var(--accent); }
