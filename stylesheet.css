@@ -187,3 +187,9 @@ span.highlight {
   display: inline-block;
   border-radius: 10px;
 }
+/* ── Honors & Awards ── */
+.honors-list { list-style: none; margin: 0; padding: 0; }
+.honors-list li { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.honors-list li:last-child { border-bottom: 0; }
+.honor-year { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.honor-org { color: var(--text-muted); }
